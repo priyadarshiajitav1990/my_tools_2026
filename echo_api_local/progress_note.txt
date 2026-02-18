@@ -1,0 +1,20 @@
+Goal: create a microservice which will echo what request reaching to it
+ 
+ next: ensure eacho includes request headers, query params, body, path, verb, and all other parts of the request reaching to this microservice
+ next: ensure eacho includes original source/client ip, client path
+ next: ensure eacho includes forwarder's ip and path in case of proxy in middleware gateway which forwards the source/client request to this microservice
+ next: ensure the micorservice has its log directory and in that stystem logs and audit logs will be there. the log rotation and the log retains of 7 days will be enforced
+ next: create a separate UI directory in that create a UI application for this microservice,
+       which will show all requests reaching it and respective response from the microservice. make each request path and time then expanding it will show request column and response column
+       allow user with start, stop and restart bottons which will work as expected
+       also ensure the UI will have settings which will show the endpoint and configurations related to microservice like dns, certificate, port and allow to edit as well, but default is localhost:2026
+
+next: make the microservice independent of OS and can run with python environment
+next: make a file named run.py which will use the venv always for all commands, then install the modules from requirements.txt, then run the microservice and the UI landing page open on browser
+next: the api output is not looking good, make it more presentable and human readable, beautify it,
+next: ensure the microservice runs in background and run will provide status, start, stop, restart arguments and ensure the UI shows the endpoint copy option for easy copy [DONE]
+next: below start button in UI, show the uptime [DONE]
+next: let the UI show live api calls [DONE]
+next: ensure the UI will have option in the panel which shows live api calls can be cleared [DONE]
+next: ensure the log tab in the UI will show the last 30 live logs [DONE]
+next in UI settings show the option for certificate upload and ensure that can be handled by the microservice as required. [DONE]

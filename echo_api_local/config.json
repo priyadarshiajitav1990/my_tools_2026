@@ -1,0 +1,5 @@
+{
+    "port": 2026,
+    "dns": "localhost",
+    "certificate": ""
+}
